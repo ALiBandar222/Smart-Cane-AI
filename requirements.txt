@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+pyserial
+pyttsx3
+Pillow
+
+# Raspberry Pi-specific dependencies:
+# picamera2
+# RPi.GPIO
+# tkinter (system package)
